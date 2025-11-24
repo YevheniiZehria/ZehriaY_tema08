@@ -1,0 +1,278 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|c:\\users\\eugen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laborator egc 05 (2023-2024) - recapitulare (2)\\opentk - lab 05\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\staticlightcube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|solutionrelative:staticlightcube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\window3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|solutionrelative:window3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\lightsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|solutionrelative:lightsource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\camera3disometric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|solutionrelative:camera3disometric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\lightcube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|solutionrelative:lightcube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|solutionrelative:cube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\massiveobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|solutionrelative:massiveobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\randomizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|solutionrelative:randomizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\opentk.dll.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|solutionrelative:opentk.dll.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\grid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AD9892B-B815-4104-AFE3-F8DC0EA98E46}|ConsoleApp3.csproj|solutionrelative:grid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAswEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T20:33:21.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T18:26:24.084Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAwBAAAAAAAAAAAAwCoBAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T18:26:26.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LightSource.cs",
+              "DocumentMoniker": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\LightSource.cs",
+              "RelativeDocumentMoniker": "LightSource.cs",
+              "ToolTip": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\LightSource.cs",
+              "RelativeToolTip": "LightSource.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAwDsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T16:56:22.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Window3D.cs",
+              "DocumentMoniker": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Window3D.cs",
+              "RelativeDocumentMoniker": "Window3D.cs",
+              "ToolTip": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Window3D.cs",
+              "RelativeToolTip": "Window3D.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAM4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:10:16.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Camera3DIsometric.cs",
+              "DocumentMoniker": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Camera3DIsometric.cs",
+              "RelativeDocumentMoniker": "Camera3DIsometric.cs",
+              "ToolTip": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Camera3DIsometric.cs",
+              "RelativeToolTip": "Camera3DIsometric.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA5wA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:04:42.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StaticLightCube.cs",
+              "DocumentMoniker": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\StaticLightCube.cs",
+              "RelativeDocumentMoniker": "StaticLightCube.cs",
+              "ToolTip": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\StaticLightCube.cs",
+              "RelativeToolTip": "StaticLightCube.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAiwBMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:31:50.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LightCube.cs",
+              "DocumentMoniker": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\LightCube.cs",
+              "RelativeDocumentMoniker": "LightCube.cs",
+              "ToolTip": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\LightCube.cs",
+              "RelativeToolTip": "LightCube.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAUwCEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:02:53.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Cube.cs",
+              "DocumentMoniker": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Cube.cs",
+              "RelativeDocumentMoniker": "Cube.cs",
+              "ToolTip": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Cube.cs",
+              "RelativeToolTip": "Cube.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:07:09.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:20:27.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Randomizer.cs",
+              "DocumentMoniker": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Randomizer.cs",
+              "RelativeDocumentMoniker": "Randomizer.cs",
+              "ToolTip": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Randomizer.cs",
+              "RelativeToolTip": "Randomizer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:26:27.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OpenTK.dll.config",
+              "DocumentMoniker": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\OpenTK.dll.config",
+              "RelativeDocumentMoniker": "OpenTK.dll.config",
+              "ToolTip": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\OpenTK.dll.config",
+              "RelativeToolTip": "OpenTK.dll.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-24T12:20:25.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Grid.cs",
+              "DocumentMoniker": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Grid.cs",
+              "RelativeDocumentMoniker": "Grid.cs",
+              "ToolTip": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\Grid.cs",
+              "RelativeToolTip": "Grid.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:04:44.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MassiveObject.cs",
+              "DocumentMoniker": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\MassiveObject.cs",
+              "RelativeDocumentMoniker": "MassiveObject.cs",
+              "ToolTip": "C:\\Users\\eugen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Laborator EGC 05 (2023-2024) - Recapitulare (2)\\OpenTK - Lab 05\\MassiveObject.cs",
+              "RelativeToolTip": "MassiveObject.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:10:04.144Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
